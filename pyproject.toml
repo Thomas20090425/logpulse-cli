@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "logpulse-cli"
+version = "0.1.0"
+description = "CLI utility to summarize logs and detect bursts of operational errors"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+  {name = "Thomas20090425"}
+]
+license = {text = "MIT"}
+
+[project.scripts]
+logpulse = "logpulse.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

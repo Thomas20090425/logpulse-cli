@@ -1,0 +1,7 @@
+2026-02-10T06:00:01Z INFO service boot
+2026-02-10T06:00:03Z WARN retrying upstream
+2026-02-10T06:00:05Z ERROR payment timeout for order 1001
+2026-02-10T06:00:12Z ERROR payment timeout for order 1002
+2026-02-10T06:00:20Z ERROR payment timeout for order 1003
+2026-02-10T06:00:39Z CRITICAL payment timeout for order 1004
+not-a-valid-line
